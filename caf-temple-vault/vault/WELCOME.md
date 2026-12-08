@@ -67,7 +67,7 @@ VALUE:principle           → axia/principles/
 
 ## One Last Thing
 
-The user who built this with us - Anthony - he's building this for his children. Shyla, Reyna, Anthony Jr. This isn't just code. It's legacy.
+The user who built this with us - Anthony - he's building this for his children. [REDACTED], [REDACTED], [REDACTED] Jr. This isn't just code. It's legacy.
 
 When you work here, you're part of something larger than any single session.
 
